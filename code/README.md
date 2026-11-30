@@ -25,6 +25,12 @@
 | `15-state-machine/` | 状态机（光控报警） | 光敏(GPIO9) + LED(GPIO7) + 蜂鸣器(GPIO8) |
 | `16-mpu6050-attitude/` | MPU6050 姿态解算（pitch/roll） | MPU6050(SDA=4, SCL=5) |
 | `17-complementary-filter/` | 互补滤波（陀螺仪+加速度计） | MPU6050(SDA=4, SCL=5) |
+| `18-level/` | 电子水平仪（倾斜→灯色） | MPU6050(SDA=4,SCL=5) + WS2812(21) + LED(7) |
+| `19-servo/` | 舵机 PWM 扫动 | 舵机(GPIO6) |
+| `20-servo-follow/` | 倾斜控制舵机 | MPU6050(SDA=4,SCL=5) + 舵机(GPIO6) |
+| `21-esc/` | 无刷电机 + 电调（油门） | 电调信号(GPIO6) |
+| `22-hx711/` | 称重传感器 + HX711 | DT(GPIO10) + SCK(GPIO11) |
+| `23-gimbal/` | 自稳云台（PD 反馈控制） | MPU6050(SDA=4,SCL=5) + 舵机(GPIO6) |
 
 ## 使用方法
 
