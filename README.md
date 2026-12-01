@@ -37,8 +37,10 @@
 | 20 | 无刷电机 + 电调 | ESC、油门 PWM |
 | 21 | 称重传感器 + HX711 | 24 位 ADC、标定 |
 | 22 | 自稳云台（PD） | 反馈控制、P/D 调参、死区 |
+| 🎯 | 单翅台 v0.1 | 舵机攻角 + 称重测力，链路打通（见 docs/单翅台v0.1记录.md）|
 
-**下一个里程碑**：2027-08 单翅测试台 + 第一组升力-频率数据。
+**进度里程碑**：单翅台 v0.1 已打通「机械 + 电气 + 数据」链路（2026-11-30）。
+**下一个里程碑**：2027-08 单翅台 v0.2（无刷电机扑动）+ 第一组升力-频率数据。
 
 ---
 
@@ -76,7 +78,10 @@ board_build.partitions = default.csv
 board_build.extra_flags = 
   -DBOARD_HAS_PSRAM
   -DARDUINO_USB_CDC_ON_BOOT=1
-lib_deps = adafruit/Adafruit NeoPixel
+lib_deps =
+    adafruit/Adafruit NeoPixel
+    madhephaestus/ESP32Servo
+    robtillaart/HX711   ; 用 robtillaart（bogde/HX711 与 ESP32Servo 冲突会卡死 attach）
 ```
 
 3. 把 `code/` 里对应课的 `main.cpp` 复制进项目的 `src/`。
