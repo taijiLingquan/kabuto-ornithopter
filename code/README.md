@@ -32,6 +32,9 @@
 | `22-hx711/` | 称重传感器 + HX711 | DT(GPIO10) + SCK(GPIO11) |
 | `23-gimbal/` | 自稳云台（PD 反馈控制） | MPU6050(SDA=4,SCL=5) + 舵机(GPIO6) |
 | `24-wingbench/` | 单翅台 v0.1（舵机攻角 + 称重测力） | 舵机(GPIO6) + HX711(DT=10,SCK=11) |
+| `25-prefs/` | 保存参数（Preferences） | 按键(GPIO2) |
+| `26-serial-cmd/` | 串口命令调参 | 无外设（串口）|
+| `27-timer/` | 定时器中断（精确定时） | 无外设（硬件定时器）|
 
 ## 使用方法
 
