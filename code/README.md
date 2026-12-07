@@ -35,6 +35,9 @@
 | `25-prefs/` | 保存参数（Preferences） | 按键(GPIO2) |
 | `26-serial-cmd/` | 串口命令调参 | 无外设（串口）|
 | `27-timer/` | 定时器中断（精确定时） | 无外设（硬件定时器）|
+| `28-freertos/` | FreeRTOS 多任务 | 无外设（双核）|
+| `29-pid/` | 深入 PID（增量式 += 积分） | MPU6050(SDA=4,SCL=5) + 舵机(GPIO6) |
+| `30-watchdog/` | 看门狗 | 无外设（esp_task_wdt）|
 
 ## 使用方法
 
