@@ -10,7 +10,7 @@
 
 ## 当前进度（2026-10）
 
-**大一上**，已完成 ESP32-S3-Zero 入门 25 课 + 3 个项目（C++ / Arduino 框架）：
+**大一上**，已完成 ESP32-S3-Zero 入门 28 课 + 3 个项目（C++ / Arduino 框架）：
 
 | 课 | 内容 | 学到的核心 |
 |---|---|---|
@@ -41,6 +41,9 @@
 | 23 | 保存参数（Preferences） | 掉电不丢、键值对、`getFloat` 默认值 |
 | 24 | 串口命令调参 | 命令解析、`readStringUntil`、`substring/toFloat` |
 | 25 | 定时器中断 | 精确定时、`timerBegin/Attach/Alarm`、ISR 计数 |
+| 26 | FreeRTOS 多任务 | 双核并行、`xTaskCreatePinnedToCore`、`vTaskDelay` |
+| 27 | 深入 PID（I 项） | 增量式 `+=` 就是积分、消除稳态误差 |
+| 28 | 看门狗 | `esp_task_wdt`、喂狗、卡死自动复位 |
 
 **进度里程碑**：单翅台 v0.1 已打通「机械 + 电气 + 数据」链路（2026-11-30）。
 **下一个里程碑**：2027-08 单翅台 v0.2（无刷电机扑动）+ 第一组升力-频率数据。
