@@ -10,7 +10,7 @@
 
 ## 当前进度（2026-10）
 
-**大一上**，已完成 ESP32-S3-Zero 入门 28 课 + 3 个项目（C++ / Arduino 框架）：
+**大一上**，已完成 ESP32-S3-Zero 入门 33 课（C++ / Arduino 框架）：
 
 | 课 | 内容 | 学到的核心 |
 |---|---|---|
@@ -23,27 +23,30 @@
 | 7 | 按键输入 | `digitalRead`、消抖 |
 | 8 | 蜂鸣器发声 | 输出外设、SOS 声音 |
 | 9 | 模拟输入 | `analogRead`、`map`、光敏传感器 |
-| 10 | 串口数据流 | CSV 格式、`millis` 时间戳 |
-| 11 | I2C 通信 | `Wire`、设备地址、扫描器 |
-| 12 | 中断 | `attachInterrupt`、ISR、`volatile` |
-| 13 | 滤波 | 移动平均 |
-| 14 | 状态机 | `enum`、`switch`、状态转移 |
-| 15 | MPU6050 姿态解算 | I2C 读寄存器、`atan2`、校准零偏 |
-| 16 | 互补滤波 | 陀螺仪 + 加速度计融合、`dt` 积分 |
-| 🎯 | 小综合：光控报警器 | 多模块整合、`else if` 链、状态灯 |
-| 17 | 电子水平仪 | 总倾斜角 `tilt`、WS2812 状态灯 |
-| 18 | 舵机 PWM | `ESP32Servo`、50Hz PWM 控角度 |
-| 19 | 倾斜控制舵机 | `map` 映射、比例控制雏形 |
-| 20 | 无刷电机 + 电调 | ESC、油门 PWM |
-| 21 | 称重传感器 + HX711 | 24 位 ADC、标定 |
-| 22 | 自稳云台（PD） | 反馈控制、P/D 调参、死区 |
-| 🎯 | 单翅台 v0.1 | 舵机攻角 + 称重测力，链路打通（见 docs/单翅台v0.1记录.md）|
-| 23 | 保存参数（Preferences） | 掉电不丢、键值对、`getFloat` 默认值 |
-| 24 | 串口命令调参 | 命令解析、`readStringUntil`、`substring/toFloat` |
-| 25 | 定时器中断 | 精确定时、`timerBegin/Attach/Alarm`、ISR 计数 |
-| 26 | FreeRTOS 多任务 | 双核并行、`xTaskCreatePinnedToCore`、`vTaskDelay` |
-| 27 | 深入 PID（I 项） | 增量式 `+=` 就是积分、消除稳态误差 |
-| 28 | 看门狗 | `esp_task_wdt`、喂狗、卡死自动复位 |
+| 11 | 串口数据流 | CSV 格式、`millis` 时间戳 |
+| 12 | I2C 通信 | `Wire`、设备地址、扫描器 |
+| 13 | 中断 | `attachInterrupt`、ISR、`volatile` |
+| 14 | 滤波 | 移动平均 |
+| 15 | 状态机 | `enum`、`switch`、状态转移 |
+| 16 | MPU6050 姿态解算 | I2C 读寄存器、`atan2`、校准零偏 |
+| 17 | 互补滤波 | 陀螺仪 + 加速度计融合、`dt` 积分 |
+| 10 | 光控报警器（小综合） | 多模块整合、`else if` 链、状态灯 |
+| 18 | 电子水平仪 | 总倾斜角 `tilt`、WS2812 状态灯 |
+| 19 | 舵机 PWM | `ESP32Servo`、50Hz PWM 控角度 |
+| 20 | 倾斜控制舵机 | `map` 映射、比例控制雏形 |
+| 21 | 无刷电机 + 电调 | ESC、油门 PWM |
+| 22 | 称重传感器 + HX711 | 24 位 ADC、标定 |
+| 23 | 自稳云台（PD） | 反馈控制、P/D 调参、死区 |
+| 24 | 单翅台 v0.1 | 舵机攻角 + 称重测力，链路打通（见 docs/单翅台v0.1记录.md）|
+| 25 | 保存参数（Preferences） | 掉电不丢、键值对、`getFloat` 默认值 |
+| 26 | 串口命令调参 | 命令解析、`readStringUntil`、`substring/toFloat` |
+| 27 | 定时器中断 | 精确定时、`timerBegin/Attach/Alarm`、ISR 计数 |
+| 28 | FreeRTOS 多任务 | 双核并行、`xTaskCreatePinnedToCore`、`vTaskDelay` |
+| 29 | 深入 PID（I 项） | 增量式 `+=` 就是积分、消除稳态误差 |
+| 30 | 看门狗 | `esp_task_wdt`、喂狗、卡死自动复位 |
+| 31 | 霍尔传感器测转速 | 中断计数、`attachInterrupt`、RPM |
+| 32 | WiFi（扫描 + 连接） | `WiFi.scanNetworks`、`WiFi.begin`、`localIP` |
+| 33 | HTTP 请求 | `HTTPClient`、GET、状态码 |
 
 **进度里程碑**：单翅台 v0.1 已打通「机械 + 电气 + 数据」链路（2026-11-30）。
 **下一个里程碑**：2027-08 单翅台 v0.2（无刷电机扑动）+ 第一组升力-频率数据。

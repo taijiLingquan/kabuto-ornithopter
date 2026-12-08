@@ -3,7 +3,7 @@
 #include <math.h>
 #include <ESP32Servo.h>
 
-// 第 27 课：深入 PID（I 项）
+// 第 29 课：深入 PID（I 项）
 // 关键：增量式的 "+=" 本身就是积分(I)，能消除稳态误差，不需要单独 Ki
 
 #define MPU_ADDR 0x68

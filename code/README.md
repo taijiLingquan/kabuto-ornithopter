@@ -38,6 +38,9 @@
 | `28-freertos/` | FreeRTOS 多任务 | 无外设（双核）|
 | `29-pid/` | 深入 PID（增量式 += 积分） | MPU6050(SDA=4,SCL=5) + 舵机(GPIO6) |
 | `30-watchdog/` | 看门狗 | 无外设（esp_task_wdt）|
+| `31-hall/` | 霍尔传感器测转速 | 霍尔(GPIO2) |
+| `32-wifi/` | WiFi（扫描 + 连接） | 无外设（内置 WiFi）|
+| `33-http/` | HTTP 请求 | 无外设（内置 WiFi）|
 
 ## 使用方法
 

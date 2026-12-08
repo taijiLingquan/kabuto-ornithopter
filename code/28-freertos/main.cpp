@@ -1,6 +1,6 @@
 #include <Arduino.h>
 
-// 第 26 课：FreeRTOS 多任务（双核并行）
+// 第 28 课：FreeRTOS 多任务（双核并行）
 // 两个任务各自独立循环，vTaskDelay 只睡自己
 
 TaskHandle_t taskA_handle = NULL;

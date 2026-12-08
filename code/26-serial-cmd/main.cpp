@@ -1,7 +1,7 @@
 #include <Arduino.h>
 #include <Preferences.h>
 
-// 第 24 课：串口命令调参（命令解析）
+// 第 26 课：串口命令调参（命令解析）
 // p0.4 设Kp / d0.2 设Kd / s 保存 / ? 查看 / r 重置
 
 Preferences prefs;

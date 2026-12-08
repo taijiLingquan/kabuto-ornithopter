@@ -1,7 +1,7 @@
 #include <Arduino.h>
 #include <esp_task_wdt.h>
 
-// 第 28 课：看门狗（Watchdog）—— 程序卡死自动复位
+// 第 30 课：看门狗（Watchdog）—— 程序卡死自动复位
 // 3 秒内必须喂狗（esp_task_wdt_reset），否则系统复位
 
 void setup() {

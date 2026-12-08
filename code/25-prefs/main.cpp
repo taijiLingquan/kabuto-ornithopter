@@ -1,7 +1,7 @@
 #include <Arduino.h>
 #include <Preferences.h>
 
-// 第 23 课：保存参数（Preferences）—— 掉电不丢
+// 第 25 课：保存参数（Preferences）—— 掉电不丢
 // 按键调 Kp，立刻存进 Flash，重启自动读回
 
 Preferences prefs;

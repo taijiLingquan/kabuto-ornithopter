@@ -1,6 +1,6 @@
 #include <Arduino.h>
 
-// 第 25 课：定时器中断（精确定时）
+// 第 27 课：定时器中断（精确定时）
 // 硬件定时器每 1ms 触发一次，ISR 里计数（不漏），loop 里每秒打印 ≈1000
 
 volatile int count = 0;
