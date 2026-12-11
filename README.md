@@ -10,7 +10,7 @@
 
 ## 当前进度（2026-10）
 
-**大一上**，已完成 ESP32-S3-Zero 入门 33 课（C++ / Arduino 框架）：
+**大一上**，已完成 ESP32-S3-Zero 入门 35 课（C++ / Arduino 框架）：
 
 | 课 | 内容 | 学到的核心 |
 |---|---|---|
@@ -47,6 +47,8 @@
 | 31 | 霍尔传感器测转速 | 中断计数、`attachInterrupt`、RPM |
 | 32 | WiFi（扫描 + 连接） | `WiFi.scanNetworks`、`WiFi.begin`、`localIP` |
 | 33 | HTTP 请求 | `HTTPClient`、GET、状态码 |
+| 34 | BLE 蓝牙 | GATT、特征、手机无线控制 |
+| 35 | JSON 解析 | `ArduinoJson`、`deserializeJson` |
 
 **进度里程碑**：单翅台 v0.1 已打通「机械 + 电气 + 数据」链路（2026-11-30）。
 **下一个里程碑**：2027-08 单翅台 v0.2（无刷电机扑动）+ 第一组升力-频率数据。
