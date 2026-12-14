@@ -41,6 +41,10 @@
 | `31-hall/` | 霍尔传感器测转速 | 霍尔(GPIO2) |
 | `32-wifi/` | WiFi（扫描 + 连接） | 无外设（内置 WiFi）|
 | `33-http/` | HTTP 请求 | 无外设（内置 WiFi）|
+| `34-ble/` | BLE 蓝牙（手机遥控 LED） | LED(GPIO2)、内置 BLE |
+| `35-json/` | JSON 解析 | 无外设（ArduinoJson 库）|
+| `36-pointer/` | C++ 指针 | 无外设（纯 C++）|
+| `37-pcnt/` | PCNT 硬件计数器 | 霍尔(GPIO2)，不用中断 |
 
 ## 使用方法
 
